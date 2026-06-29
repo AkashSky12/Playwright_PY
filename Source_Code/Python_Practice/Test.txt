@@ -1,0 +1,6 @@
+act
+bat
+cat
+deer
+ear
+fun
