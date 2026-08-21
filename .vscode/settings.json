@@ -1,0 +1,14 @@
+{
+    "python.testing.pytestArgs": [
+        "-s",
+        "Source_Code"
+    ],
+    "python.testing.unittestEnabled": false,
+    "python.testing.pytestEnabled": true,
+    "python.defaultInterpreterPath": "/Users/akash/c/Playwright_PY/.venv/bin/python",
+    "python.terminal.activateEnvironment": true,
+    "python.analysis.extraPaths": [
+        "/Users/akash/c/Playwright_PY/.venv/lib/python3.14/site-packages",
+        "./Source_Code/Playwright_Practice"
+    ]
+}

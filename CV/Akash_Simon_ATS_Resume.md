@@ -10,7 +10,7 @@ style: |
 ---
 
 # AKASH SIMON
-Kuala Lumpur, Malaysia | +60 12-747-4204 | +91 81058-44868 | akash.mosey99@gmail.com | LinkedIn: www.linkedin.com/in/akash-simon
+Kuala Lumpur, Malaysia | +60 12-747-4204 | +91 81058-44868 | akash.mosey99@gmail.com | LinkedIn: www.linkedin.com/in/akash-simon | Portfolio: https://www.akashsimon.com | GitHub: https://github.com/Akash-Pilot
 
 ## Professional Summary
 QA Engineer with 10+ years in manual and automation testing across web, mobile (Android/iOS), and APIs. Strong in UI automation, test planning, defect management, and Agile/Scrum. Experienced in frameworks (Selenium/Java, Playwright/Python), API automation (REST Assured, Postman/Swagger), performance monitoring (Grafana K6), CI/CD (Jenkins), and test management (Jira, TestRail). Passionate about improving quality processes, mentoring teams, and delivering reliable software at scale.
